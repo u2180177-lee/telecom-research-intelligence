@@ -18,11 +18,14 @@ Email: u2180177@gmail.com
 
 ## 🎯 Research Motivation
 
-This project was developed as a technical prototype aligned with the **ELEC0054 – Case Law Intelligence** initiative.
+This project serves as a technical prototype for an **Automated Research Intelligence Pipeline**. 
 
-It demonstrates how engineering discipline, data robustness, and automated reporting can be combined to transform fragmented academic sources into stakeholder-ready intelligence.
+It demonstrates how engineering discipline, data robustness, and automated reporting can be combined to transform fragmented, unstructured academic sources into structured, stakeholder-ready intelligence. 
 
-The architecture is **domain-agnostic**, meaning it can be directly adapted to legal documents, policy reports, or technical standards.
+While currently demonstrated using telecommunications research, the architecture is **domain-agnostic** and designed to be easily adapted for:
+* **Legal Intelligence**: Structuring case laws and regulatory filings.
+* **Policy Analytics**: Monitoring and summarizing technical standards or white papers.
+* **Academic Monitoring**: Automated tracking of specific research trends.
 
 ---
 
