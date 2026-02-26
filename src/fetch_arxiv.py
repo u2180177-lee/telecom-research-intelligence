@@ -14,7 +14,7 @@ def download_papers():
     client = arxiv.Client()
     search = arxiv.Search(
         query=QUERY,
-        max_results=3,
+        max_results=30,
         sort_by=arxiv.SortCriterion.SubmittedDate
     )
 
