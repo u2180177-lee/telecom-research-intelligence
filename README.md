@@ -63,6 +63,8 @@ data/
     results.json    Structured knowledge base
 Research_Digest.md  Generated intelligence report
 requirements.txt    Dependency list
+
+```
 ---
 
 ## 🚀 Quick Start
